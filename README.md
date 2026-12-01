@@ -43,3 +43,16 @@ On the practical side, I now have a dedicated desk controller for everyday short
 * **Bottom-mounted XIAO:** Tucking `U1` underneath the right side of the OLED kept the top edge clean and cut down overall board height without overlapping the OLED header pins.
 * **RF Keepout Clearance:** Tracks were manually routed outside the bottom strip of the XIAO (around the NFC/antenna area) to avoid detuning the 2.4 GHz ceramic antenna.
 * **Compact Diode Placement:** All nine SMD `1N4148W` diodes sit on the bottom layer directly beneath each switch footprint to keep routing short and tidy.
+
+
+
+
+### Main Highlights (Picture of Schematic, 3D And PCB)
+
+<img width="1169" height="828" alt="Schematic_Macropad_2026-12-01" src="https://github.com/user-attachments/assets/6e65eb36-6861-4917-9857-a294400fe721" />
+
+<img width="269" height="370" alt="PCB_PCB_Macropad_2026-12-01" src="https://github.com/user-attachments/assets/e86337c7-62bf-4706-b748-40456064b21b" />
+<img width="543" height="494" alt="11" src="https://github.com/user-attachments/assets/1fda47ee-6bb2-42a9-828f-e07540a5a46f" />
+
+
+
