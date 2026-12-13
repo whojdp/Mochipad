@@ -10,7 +10,7 @@ Build arounf the SEEED XIAO, it has 9 tactile keys, a clickable roatary knob(tuf
 
 I really wanted to make my first project and felt that macropad is the perfect palce to start, it took me around 12-13 hours to complete this and was really fun to make, even though it was a bit complicated a lol here n there but I managed. I have no regrets starting this
 
-On the practical side, I now have a dedicated desk controller for everyday shortcuts, layer switching, media playback, and volume control via the rotary knob, with the OLED showing active layers or status info. All this is just for name sake ts gonna look soo tuff on my desk muhehehehehehehe AND I MADE IT
+Well and now after completing this, what do I have? A literal MACROPAD! Muhehehehehe endless possibilities to code it adn use it my way, I'd lowk try stuffing Minecraft controls onto it or maybe use it for smth else, endless possibilities (need to stop using cracked Minecraft soon too ahem)
 
 ## Hardware & Technical Specs
 
@@ -42,17 +42,13 @@ On the practical side, I now have a dedicated desk controller for everyday short
 
 ## PCB Design Highlights
 
-* **Bottom-mounted XIAO:** Tucking `U1` underneath the right side of the OLED kept the top edge clean and cut down overall board height without overlapping the OLED header pins.
-* **RF Keepout Clearance:** Tracks were manually routed outside the bottom strip of the XIAO (around the NFC/antenna area) to avoid detuning the 2.4 GHz ceramic antenna.
-* **Compact Diode Placement:** All nine SMD `1N4148W` diodes sit on the bottom layer directly beneath each switch footprint to keep routing short and tidy.
+* **Bottom-mounted XIAO:** Shifted `U1` underneath the right side of the OLED to keep top edge clean and cut down overall board height without overlapping the OLED header pins.
+* **Manual rerouting below U1:** Tracks were manually routed outside the bottom strip of the XIAO (around the NFC/antenna area) to avoid detuning the 2.4 GHz ceramic antenna.
+* **Compact Diode Placement:** All nine SMD `1N4148W` diodes sit on the bottom layer directly beneath each switch footprint to keep routing ez n convenient.
 
 ## Firmware
 
-A starter wired USB-C Arduino sketch is located at [`firmware/mochipad.ino`](firmware/mochipad.ino). It uses the verified pinout above with `Adafruit_TinyUSB` and `Adafruit_SSD1306` to handle:
-- 3x3 key matrix scanning (`D0`–`D2` rows driven `LOW`, `D3`/`D6`/`D7` columns read via `INPUT_PULLUP`) sending customizable USB HID keypresses
-- EC11 rotary encoder (`D8`, `D10`, `D9`) for system volume up/down and mute toggle
-- 0.91" I2C OLED (`D4`/`D5`, address `0x3C`) displaying the active keypress or encoder action
-
+A starter wired USB-C Arduino sketch is located at [`firmware/mochipad.ino`](firmware/mochipad.ino). It's bare bones cause I'll build the firmware from scratch when I actually built it
 ## Screenshots & Renders
 
 ### Enclosure & Full Assembly
@@ -63,7 +59,8 @@ A starter wired USB-C Arduino sketch is located at [`firmware/mochipad.ino`](fir
 
 ### Schematic & PCB
 ![Schematic](screenshots/schematic.png)
-![PCB 2D Layout](screenshots/pcb-2d-layout.png)
+![PCB 2D Layout](screenshots/PCB2dyea.png)
+![PCB 2D Top](screenshots/PCB-2d.png)
 ![PCB 3D Front](screenshots/pcb-3d-front.png)
 ![PCB 3D Back](screenshots/pcb-3d-back.png)
 
@@ -87,8 +84,7 @@ Mochipad/
 │   ├── Knob.step
 │   ├── Knob.stl
 │   ├── Top_Faceplate.step
-│   ├── Top_Faceplate.stl
-│   └── generate_mochipad_cad.py
+│   └── Top_Faceplate.stl
 ├── firmware/
 │   └── mochipad.ino
 ├── pcb/
@@ -96,13 +92,13 @@ Mochipad/
 │   ├── SCH_Macropad_2026-12-13.json
 │   └── gerbers.zip
 └── screenshots/
+    ├── PCB-2d.png
+    ├── PCB2dyea.png
     ├── enclosure-assembly.png
     ├── enclosure-bottom.png
     ├── enclosure-exploded.png
     ├── enclosure-preview.png
     ├── enclosure-rear-right.png
-    ├── pcb-2d-layout.png
-    ├── pcb-2d-top.png
     ├── pcb-3d-back.png
     ├── pcb-3d-front.png
     └── schematic.png
