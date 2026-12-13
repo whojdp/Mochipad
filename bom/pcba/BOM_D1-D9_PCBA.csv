@@ -1,0 +1,3 @@
+ID,Name,Designator,Footprint,Quantity,Manufacturer Part,Manufacturer,Supplier,Supplier Part,Price,Pins,3DModel,Contributor,JLCPCB Part Class,link
+3,1N4148W T4,"D1,D2,D3",SOD-123_L2.8-W1.8-LS3.7-RD,3,1N4148W,CJ(江苏长电/长晶),LCSC,C2099,,2,SOD-123_L2.8-W1.8-LS3.7-RD,立创EDA官方封装库,Extended Part,https://item.szlcsc.com/301422.html
+4,1N4148W T4,"D4,D5,D6,D7,D8,D9",SOD-123_L2.8-W1.8-LS3.7-RD,6,1N4148W,CJ(江苏长电/长晶),LCSC,C2099,,2,SOD-123_L2.8-W1.8-LS3.7-RD,立创EDA官方封装库,Extended Part,https://lcsc.com/eda_search?q=C2099&%26type=1&ref=editor
